@@ -1,3 +1,4 @@
+import newsEncontroImpacto2026Img from "@/assets/news-encontro-impacto-2026.jpg";
 import newsDiaDOutubroRosa2026Img from "@/assets/news-dia-d-outubro-rosa-2026.webp";
 import newsOutubroRosa2026Img from "@/assets/news-outubro-rosa-2026.webp";
 import newsOutubraRosaImg from "@/assets/news-outubro-rosa.png";
@@ -35,6 +36,38 @@ export interface NewsArticle {
 }
 
 export const newsArticles: NewsArticle[] = [
+  {
+    slug: "encontro-impacto-outubro-rosa-2026",
+    title: "Med Imagem e Clínica Salles apresentam resultados do Outubro Rosa e anunciam Dia D de 2027",
+    excerpt:
+      "A 4ª edição reuniu cerca de 4.200 pessoas no Dia D e distribuiu 1.664 prescrições para mamografia. No Encontro de Impacto & Reconhecimento, o movimento celebrou os resultados e anunciou o Dia D da 5ª edição, em 2 de outubro de 2027.",
+    date: "25 de novembro de 2026",
+    dateISO: "2026-11-25",
+    category: "Saúde",
+    image: newsEncontroImpacto2026Img,
+    content: [
+      "A Med Imagem e a Clínica Salles reuniram parceiros, embaixadoras e equipes no dia <strong>25 de novembro</strong>, no <strong>Bússola Hub, em São Mateus</strong>, para celebrar os resultados da 4ª edição do Outubro Rosa São Mateus. O <strong>Encontro de Impacto &amp; Reconhecimento</strong> foi também um momento de agradecer às pessoas e empresas que ajudaram a levar informação, orientação e acolhimento à comunidade.",
+      "<strong>Prevenção e cuidado em São Mateus</strong>",
+      "Cerca de <strong>4.200 pessoas</strong> participaram do Dia D, e <strong>1.664 prescrições para mamografia</strong> foram distribuídas ao longo da campanha. A mobilização chegou a empresas e comunidades por meio da Caravana Rosa, que abriu espaço para conversar sobre a saúde da mulher e orientar sobre a importância da detecção precoce do câncer de mama.",
+      "O trabalho seguiu após o Dia D, com acolhimento individual, orientação às mulheres e agendamento de exames. Para a Med Imagem, esse acompanhamento faz parte do compromisso assumido com a campanha e ajuda a transformar a orientação recebida durante as ações em um próximo passo no cuidado com a saúde.",
+      "O encontro também reconheceu as <strong>empresas que cuidam</strong>. Ao abrirem suas portas para conversas sobre saúde, mobilizarem suas equipes e colocarem suas estruturas à disposição da campanha, elas contribuíram para que a informação chegasse a mais pessoas em São Mateus.",
+      "<strong>Dia D de 2027 já tem data marcada</strong>",
+      "O <strong>Dia D da 5ª edição do Outubro Rosa São Mateus</strong> será realizado no <strong>sábado, 2 de outubro de 2027</strong>. A data foi anunciada durante o encontro, junto com o lançamento do site oficial do movimento.",
+      "O site será o canal direto com a comunidade ao longo do ano. Por ele, será possível conhecer a história da campanha, acompanhar as novidades e consultar a programação da próxima edição à medida que for divulgada.",
+      "A Med Imagem agradece a cada pessoa que participou, apoiou ou ajudou a organizar as ações desta edição. Foi com essa participação que o Outubro Rosa chegou a tantos lugares de São Mateus.",
+    ],
+    highlight: {
+      title: "Dia D — Outubro Rosa São Mateus 2027 (5ª edição)",
+      items: [
+        { label: "Data", value: "Sábado, 2 de outubro de 2027" },
+        { label: "Local", value: "São Mateus/ES" },
+      ],
+    },
+    credit: null,
+    seoTitle: "Outubro Rosa São Mateus: resultados da 4ª edição e Dia D de 2027 – Med Imagem",
+    seoDescription:
+      "A 4ª edição do Outubro Rosa São Mateus reuniu cerca de 4.200 pessoas e distribuiu 1.664 prescrições para mamografia. O Dia D da 5ª edição será em 2 de outubro de 2027.",
+  },
   {
     slug: "dia-d-outubro-rosa-2026",
     title: "Dia D do Outubro Rosa São Mateus 2026 reúne prevenção e acolhimento no SESC",
