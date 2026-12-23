@@ -52,7 +52,7 @@ const Footer = () => {
             <h4 className="font-heading font-semibold text-lg mb-4">Links úteis</h4>
             <ul className="space-y-2 text-sm opacity-80">
               <li><Link to="/convenios" className="hover:opacity-100 transition-opacity">Convênios</Link></li>
-              <li><a href="https://web.clinux.com.br/portal/medimagemsm/resultados" target="_blank" rel="noopener noreferrer" className="hover:opacity-100 transition-opacity">Resultados</a></li>
+              <li><a href="https://medimagemsm.ddns.net/resultado/" target="_blank" rel="noopener noreferrer" className="hover:opacity-100 transition-opacity">Resultados</a></li>
               <li><Link to="/blog" className="hover:opacity-100 transition-opacity">Blog</Link></li>
               <li><Link to="/perguntas-frequentes" className="hover:opacity-100 transition-opacity">Perguntas Frequentes</Link></li>
               <li><Link to="/contato" className="hover:opacity-100 transition-opacity">Contato</Link></li>
